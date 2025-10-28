@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: whitesmoke;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #000;
+  padding: 15px 40px;
+}
+
+.logo {
+  display: flex;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.logo img {
+  height: 35px;
+  margin-right: 8px;
+}
+
+
+.search-bar {
+  display: flex;
+  background-color: #2a2a2a;
+  border-radius: 30px;
+  padding: 10px 20px;
+  width: 40%;
+  justify-content: left;
+}
+
+.search-bar i {
+  color: #999;
+  margin-right: 10px;
+  justify-content: left;
+}
+
+.search-bar input {
+  background: none;
+  border: none;
+  outline: none;
+  color: #fff;
+  width: 100%;
+  font-size: 16px;
+}
+
+
+nav{
+    padding: 20px 0;
+}
+
+nav ul{
+list-style: none;
+display:flex;
+justify-content: center;
+gap: 130px;
+font-size: 17px;
+}
+
+nav a{
+text-decoration: none;
+transition: 0.25s;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+
+nav li:hover > a{
+    color: #ff9900;
+    font-weight: 200;
+}
+
+nav .submenu{
+position: absolute;
+display: block;
+background-color: white;
+min-width: 120px;
+padding: 10px 5px;
+border: 1px solid #ccc;
+opacity: 0;
+visibility: hidden;
+transition: 0.25s;
+border-radius: 8px;
+font-size: 16px;
+}
+
+
+nav li:hover > .submenu{
+opacity: 1;
+margin-top: 0;
+visibility: visible;
+}
+
+nav li .submenu li:hover a{
+    padding: 0px 0;
+    display: inline-block;
+}
+
+nav .submenu .submenu{
+    left: 100%;
+    top: auto;
+}
+
+
+  .container {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-banner {
+  background-image: url("https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Flarge%2Fipad-air-m3-6119.jpg&w=1920&q=100");
+  background-position: center;
+  background-size: cover;
+  width: 60%;
+  height: 510px;
+  border-radius: 10px;
+  margin: 20px 0px;
+}
+
+.side-banners {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 27%;
+  margin: 20px 0px;
+}
+
+.airpods {
+  background-image: url("https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Flarge%2FAirpods-Pro-3-6486.png&w=1920&q=75");
+  background-size: cover;
+  background-position: center;
+  height: 250px;
+  border-radius: 10px;
+}
+
+.watch {
+  background-image: url("https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Flarge%2FApple-Watch-Series-11dd-6576.png&w=1920&q=75");
+  background-position: center;
+  height: 240px;
+  border-radius: 10px;
+}
+
