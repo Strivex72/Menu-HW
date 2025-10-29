@@ -19,7 +19,7 @@ body {
 
 .logo {
   display: flex;
-  font-size: 1.6rem;
+  font-size: 25.6px;
   font-weight: 600;
 }
 
@@ -149,4 +149,5 @@ nav .submenu .submenu{
   height: 240px;
   border-radius: 10px;
 }
+
 
